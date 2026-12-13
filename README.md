@@ -13,4 +13,4 @@ Mostly messing around with offensive security, CTFs, and breaking stuff.
 
 ## elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/diogo--torres/) · [writeups & research](https://www.torresx.dev) · [Hack The Box](https://profile.hackthebox.com/profile/019c5d75-efd7-73f3-bf77-b8d5b49c1142) · [xSTF](https://xstf.pt)
+[LinkedIn](https://www.linkedin.com/in/diogo--torres/) · [Writeups & Research](https://www.torresx.dev) · [Hack The Box](https://profile.hackthebox.com/profile/019c5d75-efd7-73f3-bf77-b8d5b49c1142) · [xSTF](https://xstf.pt)
